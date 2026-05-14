@@ -1,0 +1,23 @@
+{
+    "name": "happyhorse-ai/happyhorse-ai-video",
+    "description": "HappyHorse AI Video - Free online AI video generator. Turn text or images into cinematic AI videos.",
+    "type": "library",
+    "keywords": ["ai", "video", "generator", "text-to-video", "image-to-video", "artificial-intelligence"],
+    "homepage": "https://happyhorse-ai.video/",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ethan",
+            "email": "qiaoc7684@outlook.com",
+            "homepage": "https://happyhorse-ai.video/"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "support": {
+        "source": "https://github.com/cheng1106ai/happyhorse-ai-video-php",
+        "issues": "https://github.com/cheng1106ai/happyhorse-ai-video-php/issues",
+        "docs": "https://happyhorse-ai.video/"
+    }
+}
